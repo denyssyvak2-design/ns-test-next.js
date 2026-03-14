@@ -1,0 +1,65 @@
+#cooperation {
+    background: #F1F4F8;
+    padding: 84px 24px 96px;
+}
+
+.cooperation-container {
+    width: min(100%, 1480px);
+    margin: 0 auto;
+}
+
+.cooperation-container h2 {
+    text-align: center;
+    color: #0F172A;
+    font-size: clamp(32px, 3.2vw, 46px);
+    font-weight: 800;
+    letter-spacing: 0.08em;
+}
+
+.cooperation-list {
+    margin-top: 58px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px 44px;
+}
+
+.cooperation-item {
+    color: #A8B4C4;
+    font-size: clamp(16px, 2.1vw, 26px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+}
+
+@media (max-width: 960px) {
+    #cooperation {
+        padding: 72px 20px 82px;
+    }
+
+    .cooperation-list {
+        margin-top: 44px;
+        gap: 18px 28px;
+    }
+
+    .cooperation-item {
+        white-space: normal;
+        text-align: center;
+    }
+}
+
+@media (max-width: 560px) {
+    .cooperation-container h2 {
+        letter-spacing: 0.04em;
+    }
+
+    .cooperation-list {
+        gap: 14px 0;
+    }
+
+    .cooperation-item {
+        width: 100%;
+    }
+}

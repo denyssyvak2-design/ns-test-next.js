@@ -1,0 +1,397 @@
+#uniform-hero {
+    position: relative;
+    overflow: hidden;
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(135deg, rgba(12, 26, 44, 0.95), rgba(32, 84, 62, 0.76)),
+        url("../images/action/img.jpg") center 30% / cover no-repeat;
+}
+
+.uniform-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at top left, rgba(255, 255, 255, 0.14), transparent 28%),
+        linear-gradient(180deg, rgba(6, 18, 30, 0.1) 0%, rgba(6, 18, 30, 0.55) 100%);
+}
+
+.uniform-hero-content {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 1180px);
+    padding: 96px 32px 112px;
+    color: #ffffff;
+}
+
+.uniform-kicker,
+.uniform-section-kicker {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+}
+
+.uniform-kicker {
+    color: #cfe7dc;
+}
+
+.uniform-hero-content h1 {
+    margin-top: 14px;
+    max-width: 700px;
+    font-size: clamp(3.2rem, 7vw, 5.7rem);
+    line-height: 0.94;
+    font-weight: 800;
+    text-shadow: 0 10px 28px rgba(1, 8, 18, 0.25);
+}
+
+.uniform-lead {
+    margin-top: 24px;
+    max-width: 760px;
+    color: rgba(238, 246, 242, 0.9);
+    font-size: clamp(1rem, 1.8vw, 1.34rem);
+    line-height: 1.68;
+    font-weight: 500;
+}
+
+.uniform-hero-link {
+    margin-top: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 210px;
+    min-height: 56px;
+    padding: 16px 28px;
+    border-radius: 14px;
+    background: #ffffff;
+    color: #184734;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 800;
+    box-shadow: 0 18px 36px rgba(8, 24, 20, 0.3);
+    transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.uniform-hero-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 22px 40px rgba(8, 24, 20, 0.34);
+}
+
+#uniform-highlights {
+    padding: 88px 24px 56px;
+    background: linear-gradient(180deg, #f1f5f1 0%, #ffffff 100%);
+}
+
+.uniform-shell {
+    width: min(100%, 1280px);
+    margin: 0 auto;
+}
+
+.uniform-header {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 28px;
+    margin-bottom: 34px;
+}
+
+.uniform-section-kicker {
+    color: #2a7a5f;
+}
+
+.uniform-header h2,
+.uniform-panel h2 {
+    margin-top: 10px;
+    color: #163828;
+    font-size: clamp(2.2rem, 4vw, 4rem);
+    line-height: 0.98;
+    font-weight: 800;
+}
+
+.uniform-section-description {
+    max-width: 470px;
+    color: #607669;
+    font-size: 17px;
+    line-height: 1.65;
+    font-weight: 500;
+}
+
+.uniform-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.uniform-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 230px;
+    padding: 28px;
+    border-radius: 24px;
+    border: 1px solid rgba(207, 223, 212, 0.95);
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.07);
+    transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.uniform-card:hover,
+.uniform-panel:hover,
+.uniform-detail-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 42px rgba(15, 23, 42, 0.11);
+}
+
+.uniform-card-featured {
+    grid-column: span 2;
+    min-height: 260px;
+    color: #ffffff;
+    border: none;
+    background:
+        linear-gradient(135deg, rgba(21, 54, 39, 0.96), rgba(42, 122, 95, 0.9)),
+        url("../images/hero/Nansen.jpg") center / cover no-repeat;
+}
+
+.uniform-card-featured h3,
+.uniform-card-featured p,
+.uniform-card-featured .uniform-badge {
+    color: #ffffff;
+}
+
+.uniform-badge {
+    display: inline-flex;
+    width: fit-content;
+    margin-bottom: 16px;
+    padding: 8px 12px;
+    border-radius: 999px;
+    background: rgba(42, 122, 95, 0.12);
+    color: #2a7a5f;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.uniform-card-featured .uniform-badge {
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.uniform-card h3 {
+    color: #163828;
+    font-size: clamp(1.4rem, 1.8vw, 1.9rem);
+    line-height: 1.08;
+    font-weight: 800;
+}
+
+.uniform-card p,
+.uniform-panel p,
+.uniform-detail-card p,
+.uniform-benefits li {
+    margin-top: 14px;
+    color: #62786d;
+    font-size: 17px;
+    line-height: 1.68;
+    font-weight: 500;
+}
+
+.uniform-card-featured p {
+    color: rgba(239, 246, 242, 0.9);
+}
+
+#uniform-program {
+    padding: 20px 24px 24px;
+    background: #ffffff;
+}
+
+.uniform-grid {
+    display: grid;
+    grid-template-columns: 1.7fr 0.9fr;
+    gap: 20px;
+}
+
+.uniform-panel,
+.uniform-detail-card {
+    padding: 32px;
+    border-radius: 24px;
+    background: #ffffff;
+    border: 1px solid rgba(213, 225, 218, 0.95);
+    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.06);
+    transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.uniform-panel-intro {
+    background: linear-gradient(180deg, #ffffff 0%, #f7faf8 100%);
+}
+
+.uniform-panel-stats {
+    background: linear-gradient(180deg, #173b2c 0%, #214f3d 100%);
+    border: none;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.uniform-stat {
+    padding: 18px 18px 20px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.uniform-stat strong {
+    display: block;
+    font-size: 1.25rem;
+    line-height: 1.3;
+}
+
+.uniform-stat span {
+    display: block;
+    margin-top: 8px;
+    color: rgba(230, 241, 235, 0.88);
+    font-size: 15px;
+    line-height: 1.6;
+    font-weight: 500;
+}
+
+.uniform-panel-stats .uniform-stat:first-child {
+    margin-top: auto;
+}
+
+.uniform-panel-stats .uniform-stat:last-child {
+    margin-bottom: auto;
+}
+
+#uniform-details {
+    padding: 40px 24px 104px;
+    background: linear-gradient(180deg, #ffffff 0%, #eef4f0 100%);
+}
+
+.uniform-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.uniform-detail-card-wide {
+    grid-column: span 2;
+}
+
+.uniform-benefits {
+    margin-top: 16px;
+    padding-left: 20px;
+}
+
+.uniform-benefits li + li {
+    margin-top: 10px;
+}
+
+@media (max-width: 1080px) {
+    .uniform-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .uniform-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 980px) {
+    #uniform-highlights,
+    #uniform-program,
+    #uniform-details {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .uniform-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .uniform-section-description {
+        max-width: 100%;
+    }
+
+    .uniform-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .uniform-detail-card-wide,
+    .uniform-card-featured {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 640px) {
+    #uniform-hero {
+        min-height: 500px;
+        background-position: center;
+    }
+
+    .uniform-hero-content {
+        padding: 68px 16px 84px;
+    }
+
+    .uniform-kicker,
+    .uniform-section-kicker {
+        font-size: 11px;
+        letter-spacing: 0.18em;
+    }
+
+    .uniform-hero-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .uniform-lead {
+        margin-top: 18px;
+        font-size: 16px;
+    }
+
+    .uniform-hero-link {
+        width: 100%;
+        min-width: 0;
+    }
+
+    #uniform-highlights,
+    #uniform-program,
+    #uniform-details {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    #uniform-highlights {
+        padding-top: 58px;
+    }
+
+    #uniform-details {
+        padding-bottom: 72px;
+    }
+
+    .uniform-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .uniform-card,
+    .uniform-panel,
+    .uniform-detail-card {
+        min-height: 0;
+        padding: 22px 18px;
+        border-radius: 20px;
+    }
+
+    .uniform-card h3 {
+        font-size: 1.45rem;
+    }
+
+    .uniform-card p,
+    .uniform-panel p,
+    .uniform-detail-card p,
+    .uniform-benefits li {
+        font-size: 15px;
+    }
+
+    .uniform-stat {
+        padding: 16px;
+    }
+}

@@ -1,0 +1,334 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+
+:root {
+    --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-emphasis: cubic-bezier(0.16, 1, 0.3, 1);
+    --duration-fast: 220ms;
+    --duration-medium: 360ms;
+    --duration-reveal: 880ms;
+    --shadow-soft: 0 18px 42px rgba(15, 23, 42, 0.12);
+    --shadow-lift: 0 24px 52px rgba(15, 23, 42, 0.16);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+html,
+body {
+    min-height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 118px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    color: #0f172a;
+}
+
+body.home-page {
+    --duration-medium: 300ms;
+    --duration-reveal: 680ms;
+}
+
+body.home-page #hero,
+body.home-page #recruitment-hero,
+body.home-page #uniform-hero,
+body.home-page #support-hero,
+body.home-page #procedure-hero {
+    --hero-glow-offset: 12px;
+    --hero-glow-scale: 0.97;
+}
+
+#hero,
+#recruitment-hero,
+#uniform-hero,
+#support-hero,
+#procedure-hero {
+    --hero-glow-offset: 24px;
+    --hero-glow-scale: 0.92;
+}
+
+#hero::before,
+#recruitment-hero::before,
+#uniform-hero::before,
+#support-hero::before,
+#procedure-hero::before {
+    content: "";
+    position: absolute;
+    inset: -16% -12%;
+    z-index: 0;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 18% 22%, rgba(96, 165, 250, 0.24), transparent 32%),
+        radial-gradient(circle at 82% 18%, rgba(255, 255, 255, 0.14), transparent 24%),
+        radial-gradient(circle at 50% 100%, rgba(191, 219, 254, 0.12), transparent 34%);
+    opacity: 0;
+    transform: translate3d(0, var(--hero-glow-offset), 0) scale(var(--hero-glow-scale));
+    transition:
+        opacity 1100ms ease,
+        transform 1400ms var(--ease-soft);
+}
+
+body.page-loaded #hero,
+body.page-loaded #recruitment-hero,
+body.page-loaded #uniform-hero,
+body.page-loaded #support-hero,
+body.page-loaded #procedure-hero {
+    --hero-glow-offset: 0px;
+    --hero-glow-scale: 1;
+}
+
+body.page-loaded #hero::before,
+body.page-loaded #recruitment-hero::before,
+body.page-loaded #uniform-hero::before,
+body.page-loaded #support-hero::before,
+body.page-loaded #procedure-hero::before {
+    opacity: 0.72;
+}
+
+body.home-page.page-loaded #hero::before {
+    opacity: 0;
+}
+
+main {
+    width: 100%;
+}
+
+.js-reveal,
+.js-card {
+    --base-transform: translate3d(0, 0, 0);
+}
+
+.js-reveal {
+    --reveal-distance: 34px;
+    --reveal-scale: 0.985;
+    opacity: 0;
+    filter: blur(12px);
+    transform: var(--base-transform) translate3d(0, var(--reveal-distance), 0) scale(var(--reveal-scale));
+    transition:
+        opacity var(--duration-reveal) ease,
+        transform var(--duration-reveal) var(--ease-soft),
+        filter 760ms ease;
+    will-change: opacity, transform, filter;
+    backface-visibility: hidden;
+}
+
+.js-reveal.is-visible {
+    opacity: 1;
+    filter: none;
+    transform: var(--base-transform) translate3d(0, 0, 0) scale(1);
+}
+
+.js-reveal-soft {
+    --reveal-distance: 18px;
+    --reveal-scale: 0.992;
+}
+
+.js-reveal-shift {
+    --reveal-distance: 46px;
+    --reveal-scale: 0.975;
+}
+
+body.home-page .js-reveal {
+    --reveal-distance: 20px;
+    --reveal-scale: 0.992;
+}
+
+body.home-page .js-reveal-shift {
+    --reveal-distance: 26px;
+    --reveal-scale: 0.986;
+}
+
+.js-reveal-delay-1 {
+    transition-delay: 90ms;
+}
+
+.js-reveal-delay-2 {
+    transition-delay: 180ms;
+}
+
+.js-reveal-delay-3 {
+    transition-delay: 270ms;
+}
+
+.js-reveal-delay-4 {
+    transition-delay: 360ms;
+}
+
+.js-hero-item {
+    --base-transform: translate3d(0, 0, 0);
+    opacity: 0;
+    transform: translate3d(0, 26px, 0) scale(0.985);
+    transition:
+        opacity 820ms ease,
+        transform 860ms var(--ease-soft);
+}
+
+.js-hero-item.is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+}
+
+body.home-page .js-hero-item {
+    transform: translate3d(0, 14px, 0) scale(0.992);
+    transition-duration: 620ms;
+}
+
+.js-parallax-layer {
+    will-change: transform;
+    transition: transform 120ms linear;
+}
+
+.js-card {
+    transition:
+        transform var(--duration-medium) var(--ease-soft) !important,
+        box-shadow var(--duration-medium) var(--ease-soft) !important,
+        border-color 280ms ease !important,
+        background-color 280ms ease !important,
+        filter 280ms ease !important;
+    will-change: transform, box-shadow;
+    backface-visibility: hidden;
+}
+
+.js-card.is-visible:hover,
+.js-card.is-visible:focus-within {
+    transform: var(--base-transform) translate3d(0, -10px, 0) scale(1.012);
+    box-shadow: var(--shadow-lift) !important;
+    filter: saturate(1.03);
+}
+
+body.home-page .js-card.is-visible:hover,
+body.home-page .js-card.is-visible:focus-within {
+    transform: var(--base-transform) translate3d(0, -5px, 0) scale(1.006);
+}
+
+.js-button {
+    transition:
+        transform 180ms ease !important,
+        box-shadow 280ms var(--ease-soft) !important,
+        filter 240ms ease !important,
+        background-color 240ms ease !important,
+        border-color 240ms ease !important,
+        color 240ms ease !important,
+        opacity 240ms ease !important;
+    will-change: transform;
+}
+
+.js-button:hover,
+.js-button:focus-visible {
+    transform: translateY(-2px);
+    filter: saturate(1.03) brightness(1.02);
+}
+
+body.home-page .js-button:hover,
+body.home-page .js-button:focus-visible {
+    transform: translateY(-1px);
+}
+
+body.home-page nav {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+body.home-page #hero::before {
+    opacity: 0 !important;
+    transform: none !important;
+}
+
+.js-button.is-pressed {
+    transform: scale(0.96) !important;
+}
+
+.js-button:focus-visible,
+.js-card:focus-within {
+    outline: none;
+}
+
+#site-footer {
+    margin-top: auto;
+}
+
+img,
+iframe {
+    max-width: 100%;
+}
+
+@media (max-width: 980px) {
+    html {
+        font-size: 15px;
+    }
+
+    section {
+        width: 100%;
+    }
+}
+
+@media (max-width: 640px) {
+    html {
+        font-size: 14px;
+    }
+
+    body {
+        min-width: 320px;
+    }
+
+    .js-reveal {
+        --reveal-distance: 22px;
+        filter: none;
+    }
+
+    .js-hero-item {
+        filter: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    #hero::before,
+    #recruitment-hero::before,
+    #uniform-hero::before,
+    #support-hero::before,
+    #procedure-hero::before {
+        opacity: 0.56;
+        transform: none;
+        transition: none;
+    }
+
+    .js-reveal,
+    .js-hero-item,
+    .js-card,
+    .js-button,
+    .js-parallax-layer {
+        transition-duration: 0.01ms !important;
+        animation: none !important;
+    }
+
+    .js-reveal,
+    .js-hero-item {
+        opacity: 1;
+        filter: none;
+    }
+
+    .js-reveal {
+        transform: var(--base-transform);
+    }
+
+    .js-hero-item {
+        transform: none;
+    }
+}

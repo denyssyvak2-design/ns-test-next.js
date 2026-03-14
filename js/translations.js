@@ -1,0 +1,5 @@
+window.NANSEN_TRANSLATIONS = {
+    pl: window.NANSEN_TRANSLATIONS_PL,
+    en: window.NANSEN_TRANSLATIONS_EN,
+    ua: window.NANSEN_TRANSLATIONS_UA
+};

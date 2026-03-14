@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zespol Szkol im. Fridtjofa Nansena | Strona glowna</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/nav.css">
+    <link rel="stylesheet" href="styles/hero.css">
+    <link rel="stylesheet" href="styles/cards.css">
+    <link rel="stylesheet" href="styles/social.css">
+    <link rel="stylesheet" href="styles/about.css">
+    <link rel="stylesheet" href="styles/cooperation.css">
+    <link rel="stylesheet" href="styles/action.css">
+    <link rel="stylesheet" href="styles/contact.css">
+    <link rel="stylesheet" href="styles/footer.css">
+</head>
+<body class="home-page" data-page="index">
+    <nav>
+        <div id="nav">
+            <div id="nav-logo">
+                <img src="images/nav/logo.png" alt="Logo">
+                <h3>Zespol Szkol <br> <span id="span-navy">im. Fridtjofa Nansena</span></h3>
+            </div>
+            <div class="language-switcher" aria-label="Wybierz jezyk">
+                <button type="button" class="language-switcher__button is-active" data-lang="pl">PL</button>
+                <button type="button" class="language-switcher__button" data-lang="en">EN</button>
+                <button type="button" class="language-switcher__button" data-lang="ua">UA</button>
+            </div>
+            <button id="nav-toggle" type="button" aria-label="Otworz menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div id="nav-links">
+                <ul>
+                    <li><a href="index.html">Strona Glowna</a></li>
+                    <li class="nav-dropdown">
+                        <button type="button" class="nav-dropdown-toggle" aria-expanded="false">
+                            Dokumenty
+                        </button>
+                        <ul class="nav-dropdown-menu">
+                            <li><a href="procedury-bezpieczenstwa-szkoly.html">Procedury bezpieczenstwa szkoly</a></li>
+                            <li><a href="procedura-kontaktow-z-rodzicami.html">Procedura kontaktow z rodzicami</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-dropdown">
+                        <button type="button" class="nav-dropdown-toggle" aria-expanded="false">
+                            Dla Kandydatow
+                        </button>
+                        <ul class="nav-dropdown-menu">
+                            <li><a href="rekrutacja.html">Rekrutacja</a></li>
+                            <li><a href="klasa-mundurowa.html">Klasa mundurowa</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="pomoc-psychologiczno-pedagogiczna.html">Pomoc Psychologiczno-Pedagogiczna</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </div>
+            <div id="nav-backdrop"></div>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <div id="hero-section">
+            <div id="hero-blur"></div>
+            <div id="hero-info">
+                <p id="text-main">Wybierz swoja droge</p>
+                <h1>Odkrywaj Wiedze,<br>Ksztaltuj Przyszlosc</h1>
+                <p>Trzy szkoly, jedna misja. Zapewniamy wszechstronne wyksztalcenie oparte na wartosciach wielkiego polarnika i odkrywcy.</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="about-container">
+        <section id="about">
+            <div id="about-img">
+                <img src="images/hero/nansen.jpg" alt="">
+            </div>
+            <div id="about-info">
+                <p id="text-main">Wybierz swoja droge</p>
+                <h1>Nasza Misja i <br>
+                    Dziedzictwo</h1>
+                <p>Namysłowskiego 11 to adres znany chyba każdemu piastowianinowi. Młodszym mieszkańcom naszego miasta
+                    miejsce to kojarzy się z potocznym określeniem „Nansen”, nieco starszym z popularną nazwą „Chemik”.
+                    <br> <br> Gmach przy Namysłowskiego – niedługiej, spokojnej uliczce – to nieodłączny element
+                    miejskiego pejzażu i swoisty punkt orientacyjny w Piastowie. Mieszkańcy Piastowa wielu adresów mogą
+                    nie znać, ale zapytani o lokalizację „Chemika” na pewno od razu udzielą precyzyjnej informacji. Nic
+                    dziwnego, skoro tradycja znajdującej się tu szkoły sięga aż do roku 1946.</p>
+            </div>
+        </section>
+    </div>
+
+    <section id="cards-info">
+        <div class="card-text">
+            <h1>Znajdz swoja sciezke edukacji!</h1>
+            <p>Nie kazdy musi isc ta sama droga. Wybierz szkole, ktora pasuje do <br> Twoich planow i charakteru.</p>
+        </div>
+    </section>
+
+    <section id="cards-section">
+        <div id="cards-wrapper">
+            <article class="info-card">
+                <div class="card-info">
+                    <img src="images/card/b1.png" alt="Liceum">
+                    <h3>Liceum <br> Ogolnoksztalcace</h3>
+                    <p>Rozwijaj pasje humanistyczne, jezykowe i scisle w nowoczesnych pracowniach. Przygotujemy Cie do matury i studiow, ale tez do swiadomych decyzji o przyszlosci.</p>
+                    <button class="card-btn">Czytaj więcej <img src="images/card/Container.png" alt=""></button>
+                </div>
+            </article>
+            <article class="info-card">
+                <div class="card-info">
+                    <img src="images/card/b2.png" alt="Technikum">
+                    <h3>Technikum</h3>
+                    <p>Zdobadz konkretny zawod i praktyczne umiejetnosci cenione na rynku pracy. Nauka laczy teorie z projektami i stazami, dzieki czemu budujesz realne doswiadczenie juz w szkole.</p>
+                    <button class="card-btn">Czytaj więcej <img src="images/card/Container.png" alt=""></button>
+                </div>
+            </article>
+            <article class="info-card">
+                <div class="card-info">
+                    <img src="images/card/b3.png" alt="Branzowa szkola">
+                    <h3>Branzowa Szkola I <br> Stopnia</h3>
+                    <p>Postaw na fach w reku i szybki start zawodowy. Uczysz sie pod okiem specjalistow, rozwijasz kompetencje praktyczne i zyskujesz solidne podstawy do dalszej kariery.</p>
+                    <button class="card-btn">Czytaj więcej <img src="images/card/Container.png" alt=""></button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="social">
+        <div class="social-container">
+            <div class="social-header">
+                <h2>Kroki Rekrutacji</h2>
+                <p>Prosty proces, Twoja wielka szansa.</p>
+            </div>
+
+            <div class="social-steps">
+                <article class="social-card">
+                    <span class="social-step-number">1</span>
+                    <h3>Wybór Kierunku</h3>
+                    <p>Zapoznaj się z ofertą LO, Technikum lub Szkoły Branżowej.</p>
+                </article>
+
+                <article class="social-card">
+                    <span class="social-step-number">2</span>
+                    <h3>Wniosek</h3>
+                    <p>Przyjdź do szkoły i złóż wniosek w sekretariacie.</p>
+                </article>
+
+                <article class="social-card">
+                    <span class="social-step-number">3</span>
+                    <h3>Dokumenty</h3>
+                    <p>Dostarcz oryginały świadectw i wyników egzaminów ósmoklasisty.</p>
+                </article>
+
+                <article class="social-card">
+                    <span class="social-step-number">4</span>
+                    <h3>Wyniki</h3>
+                    <p>Sprawdź listę zakwalifikowanych i potwierdź wolę nauki.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="action">
+        <div class="action-container">
+            <div class="action-header">
+                <div>
+                    <p class="action-kicker">NASZA SPOLECZNOSC</p>
+                    <h2>Zycie Szkoly</h2>
+                </div>
+            </div>
+
+            <div class="action-grid">
+                <article class="action-card action-card-feature">
+                    <div class="action-top">
+                        <div class="action-card-content">
+                            <span class="action-pill">NAJWAZNIEJSZE WYDARZENIA</span>
+                            <h3>Remont szkoły 2025/2026</h3>
+                            <p>W roku szkolnym 2025/2026 zostanie rozpoczęty remont naszej szkoły.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="action-card action-card-blue">
+                    <div class="action-card-content">
+                        <h3>Samorzad Uczniowski</h3>
+                        <p>Mamy realny wplyw na to, co dzieje sie w szkole.</p>
+                    </div>
+                </article>
+
+                <article class="action-card action-card-social">
+                    <iframe class="facebook"
+                        src="https://www.instagram.com/samorzad_uczniowski_nansen/"
+                        width="500"
+                        height="600"
+                        style="border:none;overflow:hidden"
+                        scrolling="no"
+                        frameborder="0"
+                        allowfullscreen="true">
+                </iframe>
+                </article>
+
+                <article class="action-card action-card-green">
+                    <div class="action-card-content">
+                        <h3>Klub Odkrywcow</h3>
+                        <p>Rozwijaj pasje naukowe i turystyczne.</p>
+                    </div>
+                </article>
+
+                <article class="action-card action-card-gallery">
+                    <div class="action-gallery-icon">O</div>
+                    <h3>Pelna Galeria</h3>
+                    <p>Ponad 2000 zdjec z zycia szkoly.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="cooperation">
+        <div class="cooperation-container">
+            <h2>NASI PARTNERZY</h2>
+            <div class="cooperation-list">
+                <span class="cooperation-item"><img src="images/cooperation/Icon(2).png" alt="logo"> Ogólnopolska sieć edukacyjna</span>
+                <span class="cooperation-item"><img src="images/cooperation/Icon.png" alt="logo"> Adobe</span>
+                <span class="cooperation-item"><img src="images/cooperation/Icon(1).png" alt="logo"> CorelDRAW</span>
+                <span class="cooperation-item"><img src="images/cooperation/Container(1).png" alt="logo"> PTTK</span>
+                <span class="cooperation-item"><img src="images/cooperation/Container.png" alt="logo"> Klub turystyczny 21</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Skontaktuj się z nami</h2>
+                <p>Masz pytania dotyczące rekrutacji lub kierunków kształcenia? Napisz do nas, lub odwiedź naszą szkołę osobiście.</p>
+
+                <div class="contact-list">
+                    <article class="contact-item">
+                        <span class="contact-icon"><img src="images/contact/b1.png" alt=""></span>
+                        <div>
+                            <h3>Adres</h3>
+                            <p>ul. Karola Namysłowskiego 11, 05-820 Piastów</p>
+                        </div>
+                    </article>
+                    <article class="contact-item">
+                        <span class="contact-icon"><img src="images/contact/b2.png" alt=""></span>
+                        <div>
+                            <h3>Telefon</h3>
+                            <p>+48 22 723 65 85</p>
+                        </div>
+                    </article>
+                    <article class="contact-item">
+                        <span class="contact-icon"><img src="images/contact/b3.png" alt=""></span>
+                        <div>
+                            <h3>Email</h3>
+                            <p>sekretariat@nansen.edu.pl</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2446.2759455705036!2d20.832065277279714!3d52.183856671975015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4719350aeef7c2cd%3A0xfe22d455c7b458e0!2zWmVzcMOzxYIgU3prw7PFgiBpbS4gRnJpZHRqb2ZhIE5hbnNlbmE!5e0!3m2!1spl!2spl!4v1772484643864!5m2!1spl!2spl" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+
+            <article class="contact-form-card">
+                <form class="contact-form" action="#">
+                    <div class="contact-form-row">
+                        <label>
+                            Imię i Nazwisko
+                            <input type="text" placeholder="Jan Kowalski">
+                        </label>
+                        <label>
+                            Adres E-mail
+                            <input type="email" placeholder="email@przyklad.pl">
+                        </label>
+                    </div>
+                    <label>
+                        Temat
+                        <select>
+                            <option>Rekrutacja</option>
+                            <option>Dokumenty</option>
+                            <option>Współpraca</option>
+                        </select>
+                    </label>
+                    <label>
+                        Wiadomość
+                        <textarea rows="5" placeholder="W czym możemy pomóc?"></textarea>
+                    </label>
+                    <button type="submit">Wyślij wiadomość</button>
+                </form>
+            </article>
+        </div>
+    </section>
+
+    <footer id="site-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h3>Zespół Szkół Nansen</h3>
+                    <p>Zespół Szkół im. Fridtjofa Nansena<br>ul. Karola Namysłowskiego 11, 05-820 Piastów</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Instagram">i</a>
+                        <a href="#" aria-label="YouTube">y</a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>NASZE SZKOŁY</h4>
+                    <a href="#">Liceum Ogólnokształcące</a>
+                    <a href="#">Technikum Informatyczne</a>
+                    <a href="#">Branżowa Szkoła I st.</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>DLA KANDYDATÓW</h4>
+                    <a href="#">Zasady Rekrutacji</a>
+                    <a href="PDF/REKRUTACJA-DO-KLAS-I-NA-ROK-SZKOLNY-2026_2027_oferta-edukacyjna.pdf">Kierunki Kształcenia</a>
+                    <a href="#">Wymagane Dokumenty</a>
+                    <a href="#">Terminy</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>NAWIGACJA</h4>
+                    <a href="https://portal.librus.pl/rodzina">Dziennik Elektroniczny</a>
+                    <a href="PDF/KADRA-PEDAGOGICZNA.pdf">Rada pedagogiczna</a>
+                    <a href="PDF/DZWONKI.pdf">Plan Lekcji</a>
+                    <a href="PDF/Statut_Zespołu_Szkół_w_Piastowie.pdf">Stat ut</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2025 Zespół Szkół im. Fridtjofa Nansena. Wszystkie prawa zastrzeżone.</p>
+                <div>
+                    <a href="https://www.instagram.com/denys__syvak/">Stronę opracował Denys Syvak</a>
+                    <a href="https://samorzad.gov.pl/web/powiat-pruszkowski">Powiat Pruszkowski</a>
+                    <a href="https://piastow.pl/">Gmina Piastowska</a>
+                    <a href="https://www.gov.pl/web/bip">BIP</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/translations-pl.js" defer></script>
+    <script src="js/translations-en.js" defer></script>
+    <script src="js/translations-ua.js" defer></script>
+    <script src="js/translations.js" defer></script>
+    <script src="js/contact-form.js" defer></script>
+    <script src="js/script.js" defer></script>
+</body>
+</html>
